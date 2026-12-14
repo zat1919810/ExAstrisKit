@@ -1,0 +1,14 @@
+Reduced CPython 3.11.9 x64: runtime/LICENSE.txt
+Included dependencies (see each tools/pylibs/*.dist-info for license terms):
+archspec-0.2.6
+astc_encoder_py-0.1.12
+attrs-26.1.0
+brotli-1.2.1
+fsspec-2026.9.0
+lz4-4.4.5
+pillow-13.0.0
+texture2ddecoder-1.0.6
+tpk_ar-0.2.4
+unitypy-1.25.4
+Optional audio decoding (vgmstream), texture encoding and UI dependencies not included.
+See THIRD_PARTY_NOTICES.md and LICENSES/ for license details.

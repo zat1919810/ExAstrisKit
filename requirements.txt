@@ -1,0 +1,13 @@
+# Exact dependency set bundled in the 2.8-dev Windows release (tools/pylibs),
+# pinned for Python 3.11 x64. Install with `--no-deps` to match the release set:
+#   py -3.11 -m pip install --no-deps -r requirements.txt
+archspec==0.2.6
+astc-encoder-py==0.1.12
+attrs==26.1.0
+brotli==1.2.1
+fsspec==2026.9.0
+lz4==4.4.5
+pillow==13.0.0
+texture2ddecoder==1.0.6
+tpk_ar==0.2.4
+UnityPy==1.25.4

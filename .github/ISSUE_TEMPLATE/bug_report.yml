@@ -1,0 +1,85 @@
+name: 缺陷报告 / Bug report
+description: 报告可复现的错误、崩溃或导出结果异常
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请先确认：
+        - 你使用的是 **Release ZIP** 还是源码检出？原始数据版本是否为文档中已验证的 `20241223213635oDdvGf`？
+        - **不要上传游戏原始文件、解包产物、真实截图或未脱敏日志**（请移除本机用户名和绝对路径）。
+        - 支持范围与限制见仓库根目录的 `README.md` 与 `SECURITY.md`；如果是未实现的功能，请改用功能请求模板。
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: 版本与运行方式
+      options:
+        - 2.8-dev（Release ZIP）
+        - 2.8-dev 源码检出（run_dev.cmd / Python）
+        - 其他或自行修改的构建
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      placeholder: 例如 Windows 11 23H2 x64
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: 复现命令或菜单操作
+      description: 请给出完整命令（含 --root / --work / 子命令）或菜单编号与输入。
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 解压到 D:\EA
+        2. 运行 Start.cmd --root ... --work ... doctor
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果与错误信息
+      description: 请粘贴脱敏后的错误文本；如与具体资源相关，请给出资源路径/包名与操作前后输出。
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: doctor
+    attributes:
+      label: doctor 输出与附加信息
+      description: 可选。请先移除本机用户名、绝对路径等隐私信息。
+      render: text
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，未找到重复问题。
+          required: true
+        - label: 我没有附带游戏原始文件、解包产物、真实截图或个人信息。
+          required: true
+        - label: 我理解本项目与鹰角网络及《来自星尘》官方无关，且不提供游戏下载。
+          required: true

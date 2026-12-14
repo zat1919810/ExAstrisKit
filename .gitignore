@@ -1,0 +1,50 @@
+# Local runtime and vendored dependencies (shipped only in release ZIPs)
+/runtime/
+/tools/pylibs/
+/SHA256SUMS.txt
+
+# Build outputs
+/dist/
+/build/
+*.egg-info/
+*.part
+*.zip
+*.7z
+*.rar
+
+# Game inputs and extracted assets: never commit these
+/exastris_extract/
+/delivery/
+/work/
+/tmp/
+apk/
+Download/
+*.apk
+*.ab
+*.unity3d
+*.vdi
+*.nemu
+*.wem
+*.bnk
+*.wav
+*.usm
+*.bik
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Binaries belong in release assets, not in git
+*.pyd
+*.dll
+*.exe
+
+# Local logs and scratch files
+*.log
+*.tmp
+*.bak
